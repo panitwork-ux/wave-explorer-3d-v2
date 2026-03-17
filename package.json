@@ -1,3 +1,4 @@
+
 {
   "name": "wave-explorer-3d",
   "version": "1.0.0",
@@ -8,8 +9,12 @@
     "build": "vite build",
     "preview": "vite preview"
   },
+  "dependencies": {
+    "three": "^0.163.0"
+  },
   "devDependencies": {
     "vite": "^5.2.0",
-    "typescript": "^5.4.0"
+    "typescript": "^5.4.0",
+    "@types/three": "^0.163.0"
   }
 }

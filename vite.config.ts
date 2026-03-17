@@ -1,3 +1,4 @@
+
 import { defineConfig } from 'vite'
 
 export default defineConfig({
@@ -6,6 +7,10 @@ export default defineConfig({
     outDir: 'dist',
     assetsDir: 'assets',
     sourcemap: false,
+    rollupOptions: {
+      input: 'index.html',
+      external: [],
+    },
   },
   server: {
     port: 3000,
@@ -15,5 +20,8 @@ export default defineConfig({
   preview: {
     port: 4000,
     host: true
+  },
+  resolve: {
+    extensions: ['.ts', '.js']
   }
 })
