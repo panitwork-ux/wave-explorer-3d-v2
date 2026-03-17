@@ -1,0 +1,15 @@
+{
+  "name": "wave-explorer-3d",
+  "version": "1.0.0",
+  "description": "3D Educational Game for Thai High School Physics",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0",
+    "typescript": "^5.4.0"
+  }
+}
